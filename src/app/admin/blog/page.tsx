@@ -261,7 +261,7 @@ export default function AdminBlog() {
                                         <td className="px-10 py-6">
                                             <div className="flex items-center gap-3">
                                                 <button
-                                                    onClick={() => openEdit(p)}
+                                                    onClick={() => openEdit(p as BlogPost)}
                                                     className="w-10 h-10 flex items-center justify-center rounded-2xl bg-slate-800 text-white hover:bg-slate-900 transition-all shadow-xl shadow-slate-200"
                                                 >
                                                     <Edit size={16} />

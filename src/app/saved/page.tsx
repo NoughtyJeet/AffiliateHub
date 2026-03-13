@@ -51,7 +51,7 @@ export default async function SavedPage() {
         `)
         .eq('user_id', session.user.id);
 
-    const savedProducts = savedItems?.map(item => item.products).filter(Boolean) || [];
+    const savedProducts = (savedItems?.map(item => item.products).filter(Boolean) || []) as unknown as Product[];
 
     return (
         <div className="bg-white min-h-screen pb-24">

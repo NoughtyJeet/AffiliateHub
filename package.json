@@ -1,12 +1,30 @@
 {
-  "name": "temp-next",
-  "version": "0.1.0",
+  "name": "affiliatehub-pro",
+  "version": "1.0.0",
+  "description": "A comprehensive affiliate marketing platform built with Next.js, Supabase, and modern web technologies",
   "private": true,
+  "homepage": "https://github.com/[USERNAME]/affiliatehub-pro#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/[USERNAME]/affiliatehub-pro.git"
+  },
+  "keywords": [
+    "affiliate-marketing",
+    "nextjs",
+    "supabase",
+    "react",
+    "typescript",
+    "tailwindcss"
+  ],
+  "author": "[YOUR NAME]",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

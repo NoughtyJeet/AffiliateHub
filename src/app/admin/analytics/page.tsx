@@ -194,7 +194,7 @@ export default function AnalyticsPage() {
                                         <div className="flex items-center gap-3">
                                             {c.product_id ? <Package size={14} className="text-orange-500" /> : <FileText size={14} className="text-blue-500" />}
                                             <span className="font-black text-gray-900 uppercase truncate max-w-[200px]">
-                                                {c.products?.title || c.blog_posts?.title || 'System Direct'}
+                                                {c.product_id ? 'Product Click' : 'Blog Click'}
                                             </span>
                                         </div>
                                     </td>
